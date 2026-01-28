@@ -1,0 +1,21 @@
+{
+  "name": "21-tooling-01-starting-project",
+  "version": "1.0.0",
+  "description": "21-tooling-01-starting-project",
+  "license": "ISC",
+  "author": "Seha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --config webpack.config.cjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@eslint/json": "^0.14.0",
+    "eslint": "^9.39.2",
+    "globals": "^17.2.0",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
